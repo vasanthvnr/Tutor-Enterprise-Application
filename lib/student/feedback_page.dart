@@ -149,7 +149,7 @@ class _FeedbackPageState extends State<FeedbackPage> {
                 // All validation passed, navigate
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (_) => const ThankYouPage()),
+                  MaterialPageRoute(builder: (_) => ThankYouPage()),
                 );
               },
               style: ElevatedButton.styleFrom(
